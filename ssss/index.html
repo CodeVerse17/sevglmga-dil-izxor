@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muazzaz, meni kechir...</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Music System - YouTube -->
+    <div id="musicContainer" style="position: fixed; bottom: 20px; left: 20px; z-index: 1000;">
+        <!-- Hidden YouTube Player -->
+        <iframe id="youtubeMusic" 
+                style="position: absolute; top: -9999px; left: -9999px; width: 1px; height: 1px; opacity: 0; pointer-events: none;" 
+                src="https://www.youtube.com/embed/BsBDB11nl1Y?autoplay=1&mute=0&loop=1&playlist=BsBDB11nl1Y&controls=1&showinfo=0&modestbranding=1&iv_load_policy=3&cc_load_policy=0&rel=0&disablekb=0&enablejsapi=1" 
+                frameborder="0" 
+                allow="autoplay; encrypted-media; fullscreen; clipboard-write; gyroscope; picture-in-picture; web-share" 
+                allowfullscreen>
+        </iframe>
+        
+        <!-- Music Control Button -->
+        <div id="musicToggle" style="
+            background: linear-gradient(135deg, #ff6b9d, #c77dff);
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 500;
+            box-shadow: 0 8px 25px rgba(255, 107, 157, 0.4);
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        ">
+            <span id="musicIcon">🎵</span>
+            <span id="musicText">Musiqani yoqing</span>
+        </div>
+        
+        <!-- Music Info -->
+        <div id="musicInfo" style="
+            margin-top: 10px;
+            padding: 8px 15px;
+            background: rgba(0, 0, 0, 0.7);
+            color: white;
+            border-radius: 15px;
+            font-size: 12px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            backdrop-filter: blur(5px);
+        ">
+            🎹 Romantik musiqa ijro etilmoqda...
+        </div>
+    </div>
+    
+    <!-- Animated Background Layers -->
+    <div class="background-layer"></div>
+    <div class="particles-container"></div>
+    <div class="glowing-orbs"></div>
+    
+    <!-- Cinematic Overlay -->
+    <div class="cinematic-overlay"></div>
+    
+    <!-- Main Container -->
+    <div class="container">
+        <header class="hero-section">
+            <div class="hero-content">
+                <h1 class="main-title typewriter">Muazzaz, meni kechir...</h1>
+                <p class="subtitle fade-in">Bugun seni xafa qilganim uchun chin dildan uzr so'rayman</p>
+            </div>
+        </header>
+        
+        <main class="main-content">
+            <section class="apology-section">
+                <div class="message-container">
+                    <p class="apology-text typewriter-delay">
+                        Muazzaz…
+                    </p>
+                    <p class="apology-text typewriter-delay-2">
+                        Bugun bo'lgan gaplar uchun seni chin yuragimdan xafa qilganimni tushundim.
+                    </p>
+                    <p class="apology-text typewriter-delay-3">
+                        Ochig'i, o'sha paytda hissiyotimni nazorat qila olmadim va juda qattiq gapirib qo'ydim…
+                    </p>
+                    <p class="apology-text emphasis typewriter-delay-4">
+                        Seni xafa qilish niyatim umuman yo'q edi.
+                    </p>
+                    <p class="apology-text typewriter-delay-5">
+                        Aksincha, seni asrashim, seni kuldirishim kerak edi…
+                    </p>
+                    <p class="apology-text emphasis typewriter-delay-6">
+                        Lekin men aksini qildim… va bundan juda afsusdaman.
+                    </p>
+                    <p class="apology-text typewriter-delay-7">
+                        Har bir aytgan so'zim uchun uzr so'rayman.
+                    </p>
+                    <p class="apology-text typewriter-delay-8">
+                        Chunki sen — oddiy inson emassan men uchun.
+                    </p>
+                    <p class="apology-text typewriter-delay-9">
+                        Sen — qalbimga yaqin, qadrli, o'zgacha insonsan.
+                    </p>
+                    <p class="apology-text emphasis typewriter-delay-10">
+                        Seni yo'qotish fikri ham menga og'ir…
+                    </p>
+                    <p class="apology-text typewriter-delay-11">
+                        Men seni xafa qilishni emas, baxtli qilishni xohlayman.
+                    </p>
+                    <p class="apology-text typewriter-delay-12">
+                        Agar imkon bersang, hammasini to'g'rilashga harakat qilaman.
+                    </p>
+                    <p class="apology-text typewriter-delay-13">
+                        Yana o'sha kulib gaplashadigan kunlarimizni qaytarmoqchiman…
+                    </p>
+                    <p class="apology-text emphasis typewriter-delay-14">
+                        Iltimos, meni kechir…
+                    </p>
+                </div>
+                
+                <div class="button-container">
+                    <button id="forgiveButton" class="forgive-btn glow-button">
+                        <span class="button-text">Bos va meni kechir 💔</span>
+                        <div class="button-glow"></div>
+                    </button>
+                </div>
+            </section>
+            
+            <!-- Hidden Love Message -->
+            <div id="loveOverlay" class="love-overlay">
+                <div class="love-message-container">
+                    <div class="heartbeat-icon">❤️</div>
+                    <p class="love-message glow-text">Men seni juda yaxshi ko'raman, Muazzaz ❤️</p>
+                </div>
+            </div>
+            
+            <!-- Memory Section -->
+            <section class="memory-section">
+                <h2 class="section-title glow-title">Bizning eng chiroyli lahzalarimiz</h2>
+                <div class="memory-lines">
+                    <p class="memory-line fade-scroll">"Sen bilan o'tgan har bir lahza — men uchun qadrli"</p>
+                    <p class="memory-line fade-scroll">"Kulganingni ko'rish — mening eng katta baxtim"</p>
+                    <p class="memory-line fade-scroll">"Sening qulayng — mening eng sevimli ovo'im"</p>
+                    <p class="memory-line fade-scroll">"Birga bo'lgan vaht — dunyodan eng yaxshisi"</p>
+                </div>
+            </section>
+            
+                    </main>
+        
+        <footer class="footer">
+            <p class="footer-text glow-text">Iltimos, yana bir imkon ber…</p>
+        </footer>
+    </div>
+    
+        
+    <!-- Heartbeat Indicator -->
+    <div class="heartbeat-indicator" id="heartbeatIndicator"></div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
